@@ -48,10 +48,14 @@ export default class ProjectMap extends View {
     cx.timer.every(LOCAL_EVERY, (cx) => this.tick(cx));
   }
 
+  // Skip refreshes while nobody can see the panel. A layout that keeps it as a tab of a
+  // block with ids "panel" and "panel-body" (tab id "project") counts it hidden on other tabs.
   shown() {
     if (props()?.folder) return true;
+    if (window()?.visible === false) return false;
     const root = layout(), panel = find(root, "panel"), body = find(root, "panel-body");
-    return Boolean(panel && !panel.hidden && body?.active === "project") && window()?.visible !== false;
+    if (panel && body) return !panel.hidden && body.active === "project";
+    return true;
   }
 
   cwd() {

@@ -1,1 +1,7 @@
-{ "place": "none" }
+{
+  "place": "none",
+  "title": "Project map",
+  "palette": [
+    { "title": "Project map", "command": "pane.split", "args": { "direction": "right", "mod": "project-map" }, "words": "roadmap issues milestones review gates diagrams adr" }
+  ]
+}

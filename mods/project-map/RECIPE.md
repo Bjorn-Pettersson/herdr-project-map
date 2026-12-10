@@ -23,7 +23,8 @@ A panel with tabs at the top: Roadmap, Reviews, one tab per diagram, Decisions.
 
 ## Built from
 
-- Mod `project-map`, `"place": "none"`, props `folder` and `reposDir` (default `~/code`).
+- Mod `project-map`, `"place": "none"`, props `folder` and `reposDir` (default `~/code`). A palette entry "Project map" runs `pane.split {direction: "right", mod: "project-map"}`.
+- Refreshes skip while the window is hidden. In a layout with blocks `panel` and `panel-body`, they also skip unless `panel-body`'s active tab is `project`.
 - `data.js` reads GitHub with `gh issue list --json ...` and `gh api repos/{owner}/{repo}/milestones`, the open PRs and current branch with `gh` and `git`, and local files. `diagram.js` turns Mermaid flowcharts into SVG. `main.js` is the view.
 - `issue-usage.py <repo>` reads `~/.claude/projects/*` transcripts and prints tokens, list-price cost and calls per issue. A call counts toward the issue in the branch name (`<issue>-<slug>`). Run with `python3 -I`, cached in `~/.claude/state/issue-usage/`.
 - Herdr API: `spaces()`, `panes()`, `focused()`, `agents()`, `exec`, `hc`, `notify`, `localStorage` for the tab and pins.
