@@ -2,6 +2,8 @@
 
 A Herdr panel that shows where a GitHub project stands and lets you approve the work Claude is waiting on.
 
+![Roadmap and Reviews tabs](preview.png)
+
 It has four kinds of tab:
 
 - **Roadmap.** Milestones and their issues as a timeline, in the order they will be built. Review gates are diamonds. If you use Claude Code, each issue shows the tokens and list-price cost it took.
