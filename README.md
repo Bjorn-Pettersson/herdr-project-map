@@ -13,7 +13,7 @@ It has four kinds of tab:
 
 The panel follows the repo of the terminal you have focused.
 
-`mods/project-map/RECIPE.md` describes the panel in enough detail to rebuild it.
+`RECIPE.md` describes the panel in enough detail to rebuild it.
 
 ## What you need
 
